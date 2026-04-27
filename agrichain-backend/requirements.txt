@@ -1,0 +1,9 @@
+flask
+flask-cors
+web3
+pandas
+numpy
+scikit-learn
+xgboost
+pickle-mixin
+python-dotenv
